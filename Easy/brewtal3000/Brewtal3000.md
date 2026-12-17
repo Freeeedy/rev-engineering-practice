@@ -16,6 +16,16 @@ gdb ./brewtal3000
 Initial run to observe:
 ```
 run
+
+
+          ( (
+           ) )
+        .-------.
+        |       |]
+        |       |]     B R E W T A L   3 0 0 0
+         `-----'       Maintenance Terminal
+
+[3 attempt(s) left] Enter maintenance PIN: 
 ```
 Set first break at main:
 ```
